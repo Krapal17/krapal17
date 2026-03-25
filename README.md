@@ -15,8 +15,10 @@
 - 🎓 B.Tech CSE (Data Science) Student  
 - 📚 Learning Machine Learning & AI  
 - 💻 Skilled in Python, Java, JavaScript, HTML/CSS, SQL, C++  
-- ⚡ Interested in Web Dev & Problem Solving  
+- ⚡ Interested in Web Development & Problem Solving  
 - 🚀 Exploring new technologies  
+
+- 📫 Reach me at **singhshekhawatkrapal@gmail.com**
 
 ---
 
@@ -40,4 +42,16 @@
 ---
 
 ## 🌐 Connect with Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/krapal-singh-shekhawat-baa155364" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+  </a>
 
+  <a href="mailto:singhshekhawatkrapal@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
+  </a>
+</p>
+
+---
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer)
