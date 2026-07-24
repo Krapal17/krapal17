@@ -26,7 +26,7 @@
 
 ### Core Languages  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,javascript,sqlite" height="50"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,sqlite" height="50"/>
 </p>
 
 ### Frameworks  
@@ -36,7 +36,7 @@
 
 ### Tools  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,linux,vscode,oracle" height="50"/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,vscode" height="50"/>
 </p>
 
 ---
